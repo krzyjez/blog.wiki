@@ -1,2 +1,2 @@
 # Spis Treści
-## Typescript
+### Typescript
